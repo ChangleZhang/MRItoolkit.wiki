@@ -1,6 +1,6 @@
 Welcome to the MRItoolkit wiki!<br>
 Here toolkit are divided into different aspect that you may want to apply on the brain MRI images.
-[点击这里进入中文页面](http://https://github.com/ChangleZhang/MRItoolkit/wiki/MRItoolkit中文指导文档页面)
+[点击这里进入中文页面](https://github.com/ChangleZhang/MRItoolkit/wiki/MRItoolkit中文指导文档页面)
 * [T1](http://)
   * [T1 volume]()
 * [DTI]()
