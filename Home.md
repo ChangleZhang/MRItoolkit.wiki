@@ -4,6 +4,9 @@ Here toolkit are divided into different aspect that you may want to apply on the
 * [T1](http://)
   * [T1 volume]()
 * [DTI]()
+  * [VBA]()
+  * [ROI parameter value]()
+  * [Fiber Connection]()
 * [fMRI]()
 * [texture]()<br>
 ...<br>
