@@ -1,6 +1,6 @@
 欢迎使用MRItoolkit的wiki功能!<br>
 根据您要处理图像模态的不同，选择需要的页面进行查看。
-[click here to reading English wiki](http://)
+<br>[click here to reading English wiki](https://github.com/ChangleZhang/MRItoolkit/wiki)
 * [T1](http://)
   * [T1 volume]()
 * [DTI]()
