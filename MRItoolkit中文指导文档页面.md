@@ -1,0 +1,10 @@
+欢迎使用MRItoolkit的wiki功能!<br>
+根据您要处理图像模态的不同，选择需要的页面进行查看。
+[click here to reading English wiki](http://)
+* [T1](http://)
+  * [T1 volume]()
+* [DTI]()
+* [fMRI]()
+* [texture]()<br>
+...<br>
+请协助我共同完成wiki的撰写工作 :)
