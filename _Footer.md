@@ -1,1 +1,1 @@
-@HITSGS T.Ma Lab
+@HITSGS Medical Image Analysis Lab
