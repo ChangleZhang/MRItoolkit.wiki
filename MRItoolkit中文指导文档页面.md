@@ -9,5 +9,6 @@
   * [Fiber Connection]()
 * [fMRI]()
 * [texture](https://github.com/ChangleZhang/MRItoolkit/wiki/texture)<br>
+* [BrainNet Viewer Self Define](https://github.com/ChangleZhang/MRItoolkit/wiki/BrainNet_Viewer_Self_Define)<br>
 ...<br>
 请协助我共同完成wiki的撰写工作 :)
