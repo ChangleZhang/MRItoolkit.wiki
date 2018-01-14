@@ -8,6 +8,6 @@
   * [ROI parameter value]()
   * [Fiber Connection]()
 * [fMRI]()
-* [texture]()<br>
+* [texture](https://github.com/ChangleZhang/MRItoolkit/wiki/texture)<br>
 ...<br>
 请协助我共同完成wiki的撰写工作 :)
